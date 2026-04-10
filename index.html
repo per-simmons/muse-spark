@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TerraCentral — Climate Action World</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+        body { font-family: 'Inter', sans-serif; background: #062b11; }
+        ::-webkit-scrollbar { display: none; }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-12px); }
+        }
+        @keyframes pulse-dot {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.6; transform: scale(0.9); }
+        }
+        .float-1 { animation: float 6s ease-in-out infinite; }
+        .float-2 { animation: float 7s ease-in-out infinite 0.3s; }
+        .float-3 { animation: float 6.5s ease-in-out infinite 0.7s; }
+        .float-4 { animation: float 5.5s ease-in-out infinite 1s; }
+        .float-5 { animation: float 7.5s ease-in-out infinite 0.5s; }
+        .float-6 { animation: float 6.8s ease-in-out infinite 0.9s; }
+        .pulse-dot { animation: pulse-dot 2s ease-in-out infinite; }
+    </style>
+</head>
+<body class="bg-[#062b11] text-white overflow-x-hidden">
+
+    <!-- NAV -->
+    <div class="fixed top-4 inset-x-0 z-[100] px-4">
+        <div class="mx-auto max-w-[1280px]">
+            <div class="h-[64px] flex items-center justify-between px-5 lg:px-7 rounded-full bg-[#0b2f15]/60 backdrop-blur-xl border border-white/10 shadow-[0_8px_40px_rgba(0,0,0,0.3)]">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-8 h-8 rounded-full bg-gradient-to-b from-[#d1ff73] to-[#c8f066] flex items-center justify-center text-[#062b11] font-semibold text-[15px] shadow-inner">T</div>
+                    <span class="text-white text-[17px] font-[550] tracking-tight">TerraCentral</span>
+                </div>
+                <div class="hidden md:flex items-center gap-1 bg-black/25 rounded-full p-1 border border-white/[0.06]">
+                    <a href="#" class="px-5 py-[8px] rounded-full text-[14px] font-medium bg-[#c8f066] text-[#062b11]">Main</a>
+                    <a href="#" class="px-5 py-[8px] rounded-full text-[14px] font-medium text-white/70 hover:text-white transition">About</a>
+                    <a href="#" class="px-5 py-[8px] rounded-full text-[14px] font-medium text-white/70 hover:text-white transition">Learn</a>
+                    <a href="#" class="px-5 py-[8px] rounded-full text-[14px] font-medium text-white/70 hover:text-white transition">Projects</a>
+                    <a href="#" class="px-5 py-[8px] rounded-full text-[14px] font-medium text-white/70 hover:text-white transition">Impact</a>
+                </div>
+                <a href="#" class="bg-[#c8f066] hover:bg-[#d1ff73] text-[#062b11] px-5 py-2.5 rounded-full text-[14px] font-[550] transition shadow-[0_4px_20px_rgba(200,240,102,0.25)]">Join Now</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <section class="relative min-h-[980px] lg:min-h-screen overflow-hidden">
+        <!-- bg glows -->
+        <div class="absolute inset-0 pointer-events-none">
+            <div class="absolute -top-[180px] -left-[120px] w-[520px] h-[520px] rounded-full bg-[#c8f066]/[0.18] blur-[130px]"></div>
+            <div class="absolute -top-[220px] left-1/2 -translate-x-1/2 w-[600px] h-[600px] rounded-full bg-[#b6f05a]/[0.22] blur-[140px]"></div>
+            <div class="absolute -top-[160px] -right-[100px] w-[480px] h-[480px] rounded-full bg-[#d4ff7a]/[0.16] blur-[120px]"></div>
+        </div>
+
+        <div class="relative max-w-[1280px] mx-auto px-6 lg:px-8 pt-[160px] lg:pt-[180px] pb-20">
+            <div class="grid lg:grid-cols-2 gap-10">
+                <!-- left -->
+                <div class="max-w-[640px]">
+                    <div class="inline-flex items-center gap-2 bg-white/[0.06] border border-white/10 rounded-full pl-2.5 pr-3.5 py-1.5 backdrop-blur-md">
+                        <span class="relative w-2 h-2">
+                            <span class="absolute inset-0 rounded-full bg-[#c8f066] pulse-dot"></span>
+                        </span>
+                        <span class="text-[13px] text-white/85 font-[450]">How it works</span>
+                    </div>
+
+                    <h1 class="mt-7 font-light tracking-[-0.02em] text-white leading-[0.95]">
+                        <span class="block text-[48px] sm:text-[60px] lg:text-[68px]">Your Ultimate Guide</span>
+                        <span class="block text-[48px] sm:text-[60px] lg:text-[68px] mt-1">to the</span>
+                        <span class="block text-[48px] sm:text-[60px] lg:text-[68px] mt-1 text-[#c8f066]">Climate Action World</span>
+                    </h1>
+
+                    <p class="mt-7 max-w-[510px] text-[17px] leading-[1.65] text-white/65 font-[400]">Monitor emissions in real-time, offset with verified projects, and learn from experts to make measurable impact.</p>
+
+                    <a href="#" class="mt-10 inline-flex items-center justify-center bg-[#c8f066] hover:bg-[#d1ff73] text-[#062b11] px-8 py-[14px] rounded-full text-[15px] font-[550] shadow-[0_10px_30px_rgba(200,240,102,0.22)] transition">Join now</a>
+                </div>
+
+                <!-- right - spacer for desktop -->
+                <div class="hidden lg:block relative h-[600px]"></div>
+            </div>
+        </div>
+
+        <!-- FLOATING CARDS -->
+        <div class="pointer-events-none select-none hidden lg:block">
+            <!-- 1 carbon budget -->
+            <div class="absolute float-1" style="top: 132px; left: 57.5%; width: 242px;">
+                <div class="bg-white/[0.07] backdrop-blur-2xl border border-white/15 rounded-[18px] p-4 shadow-[0_20px_60px_rgba(0,0,0,0.4)]">
+                    <div class="flex items-start justify-between">
+                        <div>
+                            <p class="text-[12px] text-white/60">Carbon budget</p>
+                            <p class="text-[30px] font-light text-white mt-1 leading-none tracking-tight">$10,000</p>
+                        </div>
+                        <div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center border border-white/10">
+                            <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M5 3l5 5-5 5" stroke="white" stroke-opacity="0.7" stroke-width="1.5" stroke-linecap="round"/></svg>
+                        </div>
+                    </div>
+                    <div class="mt-4 h-[6px] bg-white/10 rounded-full overflow-hidden">
+                        <div class="h-full w-[72%] bg-[#c8f066] rounded-full"></div>
+                    </div>
+                    <p class="text-right text-[11px] text-white/50 mt-1.5 font-medium">72%</p>
+                </div>
+            </div>
+
+            <!-- 2 connected -->
+            <div class="absolute float-2" style="top: 172px; right: 9.2%; width: 168px;">
+                <div class="bg-white/[0.07] backdrop-blur-2xl border border-white/15 rounded-[18px] p-4 shadow-[0_20px_60px_rgba(0,0,0,0.4)]">
+                    <div class="flex items-start justify-between">
+                        <div>
+                            <p class="text-[14px] text-white leading-snug font-[450]">Connected</p>
+                            <p class="text-[14px] text-white/70 leading-snug -mt-0.5">Sensor Network</p>
+                        </div>
+                        <div class="w-5 h-5 rounded-full bg-[#1e3d27] flex items-center justify-center mt-0.5">
+                            <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M3 6l2 2 4-4" stroke="#c8f066" stroke-width="1.8" stroke-linecap="round"/></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 offset/remove -->
+            <div class="absolute float-3" style="top: 347px; left: 59.8%; width: 262px;">
+                <div class="bg-white/[0.07] backdrop-blur-2xl border border-white/15 rounded-[18px] p-4 shadow-[0_20px_60px_rgba(0,0,0,0.4)]">
+                    <div class="space-y-3.5">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-2.5">
+                                <div class="w-7 h-7 rounded-full bg-white/10 flex items-center justify-center">
+                                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 3v8M5 6l3-3 3 3" stroke="#c8f066" stroke-width="1.4" stroke-linecap="round"/></svg>
+                                </div>
+                                <span class="text-[12.5px] text-white/70">Offset:</span>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-[11px] text-white/55 leading-none">300 trees</div>
+                                <div class="text-[15px] text-white font-medium leading-tight mt-0.5">215.32 kg</div>
+                            </div>
+                        </div>
+                        <div class="h-px bg-white/10"></div>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-2.5">
+                                <div class="w-7 h-7 rounded-full bg-white/10 flex items-center justify-center">
+                                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 13V5M5 10l3 3 3-3" stroke="#c8f066" stroke-width="1.4" stroke-linecap="round"/></svg>
+                                </div>
+                                <span class="text-[12.5px] text-white/70">Remove:</span>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-[11px] text-white/55 leading-none">0.02 tonnes</div>
+                                <div class="text-[15px] text-white font-medium leading-tight mt-0.5">1,377.25 kg</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 co2 -->
+            <div class="absolute float-4" style="top: 426px; right: 9.5%; width: 138px;">
+                <div class="bg-white/[0.07] backdrop-blur-2xl border border-white/15 rounded-[18px] p-3.5 shadow-[0_20px_60px_rgba(0,0,0,0.4)]">
+                    <div class="flex items-center justify-between">
+                        <span class="text-[13px] text-white font-medium">CO&#8322;</span>
+                        <span class="text-[11px] text-white/55">Carbon</span>
+                    </div>
+                    <div class="mt-3 flex items-end gap-[3px] h-[40px]">
+                        <div class="w-[8px] h-[18px] rounded-[2px] bg-white/25"></div>
+                        <div class="w-[8px] h-[26px] rounded-[2px] bg-white/25"></div>
+                        <div class="w-[8px] h-[14px] rounded-[2px] bg-white/25"></div>
+                        <div class="w-[8px] h-[32px] rounded-[2px] bg-[#c8f066]"></div>
+                        <div class="w-[8px] h-[22px] rounded-[2px] bg-white/25"></div>
+                        <div class="w-[8px] h-[28px] rounded-[2px] bg-white/25"></div>
+                        <div class="w-[8px] h-[16px] rounded-[2px] bg-white/25"></div>
+                        <div class="w-[8px] h-[24px] rounded-[2px] bg-white/25"></div>
+                        <div class="w-[8px] h-[20px] rounded-[2px] bg-white/25"></div>
+                        <div class="w-[8px] h-[30px] rounded-[2px] bg-white/25"></div>
+                    </div>
+                    <div class="mt-2.5 text-[13.5px] text-white font-medium">1,325.44 kg</div>
+                </div>
+            </div>
+
+            <!-- 5 reviews -->
+            <div class="absolute float-5" style="bottom: 218px; left: 54.8%; width: 154px;">
+                <div class="bg-white/[0.07] backdrop-blur-2xl border border-white/15 rounded-[18px] p-4 shadow-[0_20px_60px_rgba(0,0,0,0.4)]">
+                    <div class="flex gap-[2px]">
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="#c8f066"><path d="M8 1.3l1.9 3.8 4.2.6-3 3 0.7 4.2L8 10.8l-3.8 2.1.7-4.2-3-3 4.2-.6L8 1.3z"/></svg>
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="#c8f066"><path d="M8 1.3l1.9 3.8 4.2.6-3 3 0.7 4.2L8 10.8l-3.8 2.1.7-4.2-3-3 4.2-.6L8 1.3z"/></svg>
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="#c8f066"><path d="M8 1.3l1.9 3.8 4.2.6-3 3 0.7 4.2L8 10.8l-3.8 2.1.7-4.2-3-3 4.2-.6L8 1.3z"/></svg>
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="#c8f066"><path d="M8 1.3l1.9 3.8 4.2.6-3 3 0.7 4.2L8 10.8l-3.8 2.1.7-4.2-3-3 4.2-.6L8 1.3z"/></svg>
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="#c8f066"><path d="M8 1.3l1.9 3.8 4.2.6-3 3 0.7 4.2L8 10.8l-3.8 2.1.7-4.2-3-3 4.2-.6L8 1.3z"/></svg>
+                    </div>
+                    <div class="text-[28px] font-light text-white leading-none mt-2">4.9</div>
+                    <div class="text-[11px] text-white/55 mt-1">&gt; 11,200 reviews</div>
+                </div>
+            </div>
+
+            <!-- 6 terracard -->
+            <div class="absolute float-6" style="bottom: 138px; left: 65.5%; width: 220px;">
+                <div class="bg-white/[0.07] backdrop-blur-2xl border border-white/15 rounded-[18px] p-4 shadow-[0_20px_60px_rgba(0,0,0,0.4)]">
+                    <div class="flex items-center justify-between">
+                        <span class="text-[13px] text-white font-[450]">TerraCard</span>
+                        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" class="text-white/60"><path d="M3 7c2-1 4-1.5 7-1.5M3 10c2-1 4-1.5 7-1.5M3 13c1-.5 2.5-.8 4-.9" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+                    </div>
+                    <div class="mt-6 flex items-center gap-3 text-white/80 text-[12.5px] font-mono tracking-wider">
+                        <span>4890</span>
+                        <span>****</span>
+                        <span class="ml-auto">04/02</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="bg-white relative">
+        <div class="max-w-[1250px] mx-auto px-6 lg:px-8 pt-24 pb-20">
+            <h2 class="text-[#0f2e18] font-light tracking-[-0.02em] leading-[1.08] text-[38px] sm:text-[48px] lg:text-[56px]">
+                Comprehensive Climate Education:<br>
+                Master the Carbon Economy
+            </h2>
+
+            <div class="grid lg:grid-cols-[1.1fr_0.9fr_0.8fr] gap-14 lg:gap-16 mt-16 items-start">
+                <!-- left -->
+                <div class="pt-2">
+                    <p class="text-[21px] leading-[1.45] font-medium text-[#0f2e18]">At TerraCentral, we believe that education is the key to success in the world of climate action</p>
+                    <p class="mt-5 text-[14px] leading-[1.7] text-[#0f2e18]/60 max-w-[350px]">Our community fosters supportive culture, offer workshops, mentorship programs, and resources to help beginners build confidence, develop strategies, and achieve their climate goals.</p>
+                    <a href="#" class="mt-8 inline-flex bg-[#c8f066] hover:bg-[#bfe55f] text-[#0f2e18] px-6 py-3 rounded-full text-[14px] font-[550] transition">Read more</a>
+                </div>
+
+                <!-- center phone -->
+                <div class="flex justify-center lg:justify-start">
+                    <div class="relative">
+                        <div class="absolute -top-16 -right-20 w-[260px] h-[260px] bg-[#c8f066]/35 rounded-full blur-[80px]"></div>
+                        <div class="relative w-[300px] h-[562px] bg-[#0a3a18] rounded-[40px] border-[6px] border-[#0f2e18] shadow-[0_40px_80px_rgba(6,43,17,0.25)] overflow-hidden">
+                            <div class="absolute top-0 inset-x-0 h-6 bg-[#081f11]"></div>
+                            <div class="px-[22px] pt-10 pb-6 h-full">
+                                <p class="text-[11px] uppercase tracking-widest text-white/55 font-medium">Total Impact</p>
+                                <div class="flex items-baseline gap-1.5 mt-1.5">
+                                    <span class="text-[28px] text-white font-light tracking-tight">74,255.00</span>
+                                    <span class="text-white/70 text-[13px]">kg CO&#8322;</span>
+                                </div>
+                                <div class="text-[#c8f066] text-[13px] font-medium mt-0.5">+10.5%</div>
+
+                                <div class="mt-5 h-[92px]">
+                                    <svg viewBox="0 0 260 92" class="w-full h-full">
+                                        <defs>
+                                            <linearGradient id="fill" x1="0" x2="0" y1="0" y2="1">
+                                                <stop offset="0%" stop-color="#c8f066" stop-opacity="0.28"/>
+                                                <stop offset="100%" stop-color="#c8f066" stop-opacity="0"/>
+                                            </linearGradient>
+                                        </defs>
+                                        <path d="M0 68 C 28 64, 48 54, 78 57 S 118 70, 148 44 S 198 18, 256 34" fill="none" stroke="#c8f066" stroke-width="2.6" stroke-linecap="round"/>
+                                        <path d="M0 68 C 28 64, 48 54, 78 57 S 118 70, 148 44 S 198 18, 256 34 L256 92 L0 92 Z" fill="url(#fill)"/>
+                                    </svg>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3 mt-5">
+                                    <button class="bg-white/12 hover:bg-white/18 text-white text-[13px] py-2.5 rounded-xl backdrop-blur font-[450] transition">Offset</button>
+                                    <button class="bg-white/12 hover:bg-white/18 text-white text-[13px] py-2.5 rounded-xl font-[450] transition">Remove</button>
+                                </div>
+
+                                <div class="mt-7 space-y-4">
+                                    <div class="flex items-center justify-between">
+                                        <div class="flex items-center gap-2.5">
+                                            <div class="w-7 h-7 rounded-full bg-white/10 flex items-center justify-center">
+                                                <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 2v2M8 12v2M3 8H2M14 8h-1M4.5 4.5l-1-1M12.5 12.5l-1-1M4.5 11.5l-1 1M12.5 3.5l-1 1" stroke="white" stroke-opacity="0.8" stroke-width="1.2" stroke-linecap="round"/></svg>
+                                            </div>
+                                            <span class="text-[13.5px] text-white/90">Forest</span>
+                                        </div>
+                                        <span class="text-[12px] text-white/60 font-mono">0.898817 ha</span>
+                                    </div>
+                                    <div class="flex items-center justify-between">
+                                        <div class="flex items-center gap-2.5">
+                                            <div class="w-7 h-7 rounded-full bg-white/10 flex items-center justify-center">
+                                                <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M2 8c1.5-1 3-1.5 6-1.5s4.5.5 6 1.5M2 11c1.5-1 3-1.5 6-1.5s4.5.5 6 1.5" stroke="white" stroke-opacity="0.8" stroke-width="1.2" stroke-linecap="round"/></svg>
+                                            </div>
+                                            <span class="text-[13.5px] text-white/90">Ocean</span>
+                                        </div>
+                                        <span class="text-[12px] text-white/60 font-mono">1.500112 tonnes</span>
+                                    </div>
+                                    <div class="flex items-center justify-between">
+                                        <div class="flex items-center gap-2.5">
+                                            <div class="w-7 h-7 rounded-full bg-white/10 flex items-center justify-center">
+                                                <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 12h10M4 9l2-2 2 1 3-3" stroke="white" stroke-opacity="0.8" stroke-width="1.2" stroke-linecap="round"/></svg>
+                                            </div>
+                                            <span class="text-[13.5px] text-white/90">Soil</span>
+                                        </div>
+                                        <span class="text-[12px] text-white/60 font-mono">12.150000 t</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- right stats -->
+                <div class="lg:pl-6 pt-4">
+                    <div>
+                        <div class="flex items-start gap-4">
+                            <div class="text-[72px] leading-none font-light text-[#0f2e18] tracking-[-0.03em]">43%</div>
+                            <div class="mt-3 w-9 h-9 rounded-full bg-[#eaf7d5] flex items-center justify-center">
+                                <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M10 14V6M10 6l-4 4M10 6l4 4" stroke="#4d7c2e" stroke-width="1.8" stroke-linecap="round"/></svg>
+                            </div>
+                        </div>
+                        <p class="mt-3 text-[15px] text-[#0f2e18]/60">Novice stewards</p>
+                    </div>
+
+                    <div class="my-10 h-px w-full max-w-[260px] bg-black/[0.08]"></div>
+
+                    <div>
+                        <div class="flex items-start gap-4">
+                            <div class="text-[72px] leading-none font-light text-[#0f2e18] tracking-[-0.03em]">67%</div>
+                            <div class="mt-3 w-9 h-9 rounded-full bg-[#eaf7d5] flex items-center justify-center">
+                                <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M10 14V6M10 6l-4 4M10 6l4 4" stroke="#4d7c2e" stroke-width="1.8" stroke-linecap="round"/></svg>
+                            </div>
+                        </div>
+                        <p class="mt-3 text-[15px] text-[#0f2e18]/60">Advanced partners</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section class="relative bg-[#062b11] border-t border-white/5 overflow-hidden">
+        <div class="absolute inset-0 pointer-events-none">
+            <div class="absolute -top-40 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-[#c8f066]/[0.08] blur-[130px] rounded-full"></div>
+            <div class="absolute bottom-0 right-[10%] w-[400px] h-[400px] bg-[#b6f05a]/[0.06] blur-[100px] rounded-full"></div>
+        </div>
+
+        <div class="relative max-w-[1250px] mx-auto px-6 lg:px-8 py-24 lg:py-[110px]">
+            <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8">
+                <div class="max-w-[640px]">
+                    <div class="inline-flex items-center gap-2 bg-white/[0.05] border border-white/10 rounded-full px-3 py-1.5 backdrop-blur">
+                        <span class="w-1.5 h-1.5 rounded-full bg-[#c8f066] animate-pulse"></span>
+                        <span class="text-[12px] text-white/70 tracking-wide">Projects</span>
+                    </div>
+                    <h2 class="mt-6 text-white font-light tracking-[-0.02em] leading-[1.05] text-[38px] sm:text-[48px] lg:text-[56px]">
+                        Fund restoration,<br>not abstraction
+                    </h2>
+                </div>
+                <p class="lg:max-w-[380px] text-[15px] leading-[1.65] text-white/60">Each project is satellite-verified, third-party audited, and updated weekly. See photos, data, and local stewards — not just a certificate.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-5 lg:gap-6 mt-14">
+                <!-- Project 1 -->
+                <div class="group relative">
+                    <div class="absolute -inset-[1px] rounded-[28px] bg-gradient-to-b from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-500"></div>
+                    <div class="relative bg-white/[0.055] backdrop-blur-2xl border border-white/12 rounded-[26px] overflow-hidden h-full">
+                        <div class="h-[180px] relative overflow-hidden">
+                            <div class="absolute inset-0 bg-gradient-to-br from-[#1a4d2e] via-[#0f2e18] to-[#062b11]"></div>
+                            <svg class="absolute inset-0 w-full h-full opacity-[0.15]" viewBox="0 0 400 180"><path d="M0 120 Q 100 80, 200 110 T 400 90 L400 180 L0 180 Z" fill="white"/></svg>
+                            <div class="absolute top-4 left-4 flex items-center gap-1.5 bg-black/30 backdrop-blur-md px-2.5 py-1 rounded-full border border-white/10">
+                                <span class="w-1.5 h-1.5 rounded-full bg-[#c8f066]"></span>
+                                <span class="text-[10px] text-white/80 uppercase tracking-wider">Amazon</span>
+                            </div>
+                            <div class="absolute bottom-4 right-4 bg-black/40 backdrop-blur-xl px-3 py-1.5 rounded-xl border border-white/10">
+                                <div class="text-[11px] text-white/60 leading-none">Live</div>
+                                <div class="text-[13px] text-white font-medium">+1.2k trees today</div>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-[18px] text-white font-[450]">Tapajós Reforestation</h3>
+                            <p class="text-[13px] text-white/55 mt-1.5 leading-snug">Brazil • Agroforestry with 240 families</p>
+                            <div class="mt-5 space-y-3">
+                                <div class="flex justify-between items-baseline">
+                                    <span class="text-[12px] text-white/50">Restored</span>
+                                    <span class="text-[15px] text-white font-medium">12,450 ha</span>
+                                </div>
+                                <div class="h-[4px] bg-white/10 rounded-full overflow-hidden">
+                                    <div class="h-full w-[84%] bg-[#c8f066] rounded-full"></div>
+                                </div>
+                                <div class="flex justify-between items-baseline pt-1">
+                                    <span class="text-[12px] text-white/50">CO&#8322; removed</span>
+                                    <span class="text-[14px] text-[#c8f066] font-medium">2.4M kg</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="group relative">
+                    <div class="absolute -inset-[1px] rounded-[28px] bg-gradient-to-b from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-500"></div>
+                    <div class="relative bg-white/[0.055] backdrop-blur-2xl border border-white/12 rounded-[26px] overflow-hidden h-full">
+                        <div class="h-[180px] relative overflow-hidden">
+                            <div class="absolute inset-0 bg-gradient-to-br from-[#0e3a5a] via-[#0a2e46] to-[#062b11]"></div>
+                            <svg class="absolute inset-0 w-full h-full opacity-[0.12]" viewBox="0 0 400 180"><path d="M0 100 Q 80 60, 160 95 T 320 85 T 400 100 L400 180 L0 180 Z" fill="white"/></svg>
+                            <div class="absolute top-4 left-4 flex items-center gap-1.5 bg-black/30 backdrop-blur-md px-2.5 py-1 rounded-full border border-white/10">
+                                <span class="w-1.5 h-1.5 rounded-full bg-[#7dd3fc]"></span>
+                                <span class="text-[10px] text-white/80 uppercase tracking-wider">Pacific</span>
+                            </div>
+                            <div class="absolute bottom-4 right-4 bg-black/40 backdrop-blur-xl px-3 py-1.5 rounded-xl border border-white/10">
+                                <div class="text-[11px] text-white/60 leading-none">This week</div>
+                                <div class="text-[13px] text-white font-medium">+47 tonnes</div>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-[18px] text-white font-[450]">Kelp Forest Revival</h3>
+                            <p class="text-[13px] text-white/55 mt-1.5 leading-snug">California • Marine permaculture</p>
+                            <div class="mt-5 space-y-3">
+                                <div class="flex justify-between items-baseline">
+                                    <span class="text-[12px] text-white/50">Sites active</span>
+                                    <span class="text-[15px] text-white font-medium">67</span>
+                                </div>
+                                <div class="h-[4px] bg-white/10 rounded-full overflow-hidden">
+                                    <div class="h-full w-[61%] bg-[#7dd3fc] rounded-full"></div>
+                                </div>
+                                <div class="flex justify-between items-baseline pt-1">
+                                    <span class="text-[12px] text-white/50">Carbon stored</span>
+                                    <span class="text-[14px] text-[#7dd3fc] font-medium">890 tonnes</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="group relative">
+                    <div class="absolute -inset-[1px] rounded-[28px] bg-gradient-to-b from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-500"></div>
+                    <div class="relative bg-white/[0.055] backdrop-blur-2xl border border-white/12 rounded-[26px] overflow-hidden h-full">
+                        <div class="h-[180px] relative overflow-hidden">
+                            <div class="absolute inset-0 bg-gradient-to-br from-[#4d3a1a] via-[#2f2410] to-[#1a160a]"></div>
+                            <svg class="absolute inset-0 w-full h-full opacity-[0.1]" viewBox="0 0 400 180"><path d="M0 140 L 80 110 L 160 130 L 240 100 L 320 120 L 400 95 L400 180 L0 180 Z" fill="white"/></svg>
+                            <div class="absolute top-4 left-4 flex items-center gap-1.5 bg-black/30 backdrop-blur-md px-2.5 py-1 rounded-full border border-white/10">
+                                <span class="w-1.5 h-1.5 rounded-full bg-[#facc15]"></span>
+                                <span class="text-[10px] text-white/80 uppercase tracking-wider">Sonora</span>
+                            </div>
+                            <div class="absolute bottom-4 right-4 bg-black/40 backdrop-blur-xl px-3 py-1.5 rounded-xl border border-white/10">
+                                <div class="text-[11px] text-white/60 leading-none">Harvest</div>
+                                <div class="text-[13px] text-white font-medium">92% verified</div>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-[18px] text-white font-[450]">Regenerative Soil</h3>
+                            <p class="text-[13px] text-white/55 mt-1.5 leading-snug">Arizona • 4,200 family farms</p>
+                            <div class="mt-5 space-y-3">
+                                <div class="flex justify-between items-baseline">
+                                    <span class="text-[12px] text-white/50">Farms enrolled</span>
+                                    <span class="text-[15px] text-white font-medium">4,200</span>
+                                </div>
+                                <div class="h-[4px] bg-white/10 rounded-full overflow-hidden">
+                                    <div class="h-full w-[92%] bg-[#facc15] rounded-full"></div>
+                                </div>
+                                <div class="flex justify-between items-baseline pt-1">
+                                    <span class="text-[12px] text-white/50">Soil carbon</span>
+                                    <span class="text-[14px] text-[#facc15] font-medium">156k tonnes</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IMPACT -->
+    <section class="bg-[#f7f9f6] relative">
+        <div class="max-w-[1250px] mx-auto px-6 lg:px-8 py-24 lg:py-[120px]">
+            <div class="grid lg:grid-cols-[1.05fr_1fr] gap-16 lg:gap-20 items-center">
+                <div>
+                    <h2 class="text-[#0f2e18] font-light tracking-[-0.02em] leading-[1.05] text-[38px] sm:text-[48px] lg:text-[54px]">
+                        Your impact,<br>live and legible
+                    </h2>
+                    <p class="mt-6 text-[16px] leading-[1.7] text-[#0f2e18]/65 max-w-[460px]">We built TerraCentral like a fitness tracker for the planet. Every action updates your dashboard in real time — no quarterly PDFs, no black boxes.</p>
+
+                    <div class="mt-10 space-y-5">
+                        <div class="flex gap-4">
+                            <div class="w-10 h-10 rounded-2xl bg-[#0f2e18]/5 flex items-center justify-center shrink-0 mt-0.5">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 3v4M10 13v4M3 10h4M13 10h4" stroke="#0f2e18" stroke-opacity="0.7" stroke-width="1.3" stroke-linecap="round"/></svg>
+                            </div>
+                            <div>
+                                <div class="text-[15px] font-medium text-[#0f2e18]">Connect your data</div>
+                                <div class="text-[14px] text-[#0f2e18]/60 mt-1 leading-snug">Link utility, travel, or purchases. We calculate automatically.</div>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="w-10 h-10 rounded-2xl bg-[#0f2e18]/5 flex items-center justify-center shrink-0 mt-0.5">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10l3 3 7-7" stroke="#0f2e18" stroke-opacity="0.7" stroke-width="1.4" stroke-linecap="round"/></svg>
+                            </div>
+                            <div>
+                                <div class="text-[15px] font-medium text-[#0f2e18]">Choose verified projects</div>
+                                <div class="text-[14px] text-[#0f2e18]/60 mt-1 leading-snug">Pick by biome, community, or co-benefits. 100% of funds reach the ground.</div>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="w-10 h-10 rounded-2xl bg-[#0f2e18]/5 flex items-center justify-center shrink-0 mt-0.5">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4v6l4 2" stroke="#0f2e18" stroke-opacity="0.7" stroke-width="1.3" stroke-linecap="round"/></svg>
+                            </div>
+                            <div>
+                                <div class="text-[15px] font-medium text-[#0f2e18]">Watch it grow</div>
+                                <div class="text-[14px] text-[#0f2e18]/60 mt-1 leading-snug">Weekly satellite updates, photos from stewards, and impact receipts.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dashboard mock -->
+                <div class="relative">
+                    <div class="absolute -top-20 -right-20 w-[320px] h-[320px] bg-[#c8f066]/20 blur-[90px] rounded-full"></div>
+                    <div class="relative bg-[#0a2f17] rounded-[32px] border border-black/10 shadow-[0_30px_80px_rgba(6,43,17,0.25)] overflow-hidden">
+                        <div class="bg-[#0f2e18] px-6 py-4 border-b border-white/5 flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <div class="w-2.5 h-2.5 rounded-full bg-[#c8f066]"></div>
+                                <span class="text-[13px] text-white/80 font-medium">Live Impact</span>
+                            </div>
+                            <span class="text-[11px] text-white/40 font-mono">UPDATED 2m ago</span>
+                        </div>
+                        <div class="p-6">
+                            <div class="grid grid-cols-3 gap-4">
+                                <div class="bg-white/[0.04] rounded-2xl p-4 border border-white/5">
+                                    <div class="text-[11px] text-white/50 uppercase tracking-wide">This month</div>
+                                    <div class="text-[22px] text-white font-light mt-1">1,247</div>
+                                    <div class="text-[12px] text-[#c8f066]">kg CO&#8322;</div>
+                                </div>
+                                <div class="bg-white/[0.04] rounded-2xl p-4 border border-white/5">
+                                    <div class="text-[11px] text-white/50 uppercase tracking-wide">Projects</div>
+                                    <div class="text-[22px] text-white font-light mt-1">3</div>
+                                    <div class="text-[12px] text-white/50">active</div>
+                                </div>
+                                <div class="bg-white/[0.04] rounded-2xl p-4 border border-white/5">
+                                    <div class="text-[11px] text-white/50 uppercase tracking-wide">Streak</div>
+                                    <div class="text-[22px] text-white font-light mt-1">47</div>
+                                    <div class="text-[12px] text-white/50">days</div>
+                                </div>
+                            </div>
+
+                            <div class="mt-6 bg-white/[0.03] rounded-2xl p-4 border border-white/5">
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-[13px] text-white/70">Removal trajectory</span>
+                                    <span class="text-[11px] text-[#c8f066]">+18% vs last month</span>
+                                </div>
+                                <div class="h-[72px] flex items-end gap-[5px]">
+                                    <div class="flex-1 bg-white/15 rounded-t" style="height: 32%"></div>
+                                    <div class="flex-1 bg-white/15 rounded-t" style="height: 45%"></div>
+                                    <div class="flex-1 bg-white/15 rounded-t" style="height: 38%"></div>
+                                    <div class="flex-1 bg-white/15 rounded-t" style="height: 58%"></div>
+                                    <div class="flex-1 bg-white/15 rounded-t" style="height: 52%"></div>
+                                    <div class="flex-1 bg-white/15 rounded-t" style="height: 71%"></div>
+                                    <div class="flex-1 bg-[#c8f066] rounded-t" style="height: 84%"></div>
+                                    <div class="flex-1 bg-[#c8f066]/70 rounded-t" style="height: 92%"></div>
+                                </div>
+                            </div>
+
+                            <div class="mt-4 space-y-2.5">
+                                <div class="flex items-center justify-between py-2.5 px-3 bg-white/[0.02] rounded-xl border border-white/[0.03]">
+                                    <div class="flex items-center gap-2.5">
+                                        <div class="w-6 h-6 rounded-full bg-[#c8f066]/15 flex items-center justify-center"><span class="text-[10px]">🌳</span></div>
+                                        <span class="text-[13px] text-white/80">Tapajós • 12 trees planted</span>
+                                    </div>
+                                    <span class="text-[11px] text-white/40">2h ago</span>
+                                </div>
+                                <div class="flex items-center justify-between py-2.5 px-3 bg-white/[0.02] rounded-xl border border-white/[0.03]">
+                                    <div class="flex items-center gap-2.5">
+                                        <div class="w-6 h-6 rounded-full bg-[#7dd3fc]/15 flex items-center justify-center"><span class="text-[10px]">🌊</span></div>
+                                        <span class="text-[13px] text-white/80">Kelp • 4.2 kg sequestered</span>
+                                    </div>
+                                    <span class="text-[11px] text-white/40">5h ago</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- metrics -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-20 pt-12 border-t border-[#0f2e18]/[0.08]">
+                <div>
+                    <div class="text-[42px] font-light text-[#0f2e18] leading-none">24,183</div>
+                    <div class="text-[13px] text-[#0f2e18]/60 mt-2">Members tracking</div>
+                </div>
+                <div>
+                    <div class="text-[42px] font-light text-[#0f2e18] leading-none">4.7M</div>
+                    <div class="text-[13px] text-[#0f2e18]/60 mt-2">kg CO&#8322; removed</div>
+                </div>
+                <div>
+                    <div class="text-[42px] font-light text-[#0f2e18] leading-none">127</div>
+                    <div class="text-[13px] text-[#0f2e18]/60 mt-2">Projects funded</div>
+                </div>
+                <div>
+                    <div class="text-[42px] font-light text-[#0f2e18] leading-none">18</div>
+                    <div class="text-[13px] text-[#0f2e18]/60 mt-2">Countries</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WAITLIST -->
+    <section class="bg-white">
+        <div class="max-w-[1250px] mx-auto px-6 lg:px-8 pb-24">
+            <div class="relative overflow-hidden rounded-[44px] bg-[#d1ff73] p-10 sm:p-14 lg:p-16 xl:p-[72px]">
+                <div class="absolute -top-24 -right-24 w-[340px] h-[340px] bg-white/25 rounded-full blur-[90px]"></div>
+                <div class="absolute -bottom-20 -left-20 w-[280px] h-[280px] bg-[#b6f05a]/30 rounded-full blur-[80px]"></div>
+
+                <div class="relative grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                    <div>
+                        <h3 class="text-[#0c2f1a] font-light tracking-[-0.02em] leading-[1.1] text-[36px] sm:text-[44px] lg:text-[48px]">
+                            TerraCentral: Join the Waitlist
+                        </h3>
+                        <p class="mt-5 text-[16px] leading-[1.6] text-[#0c2f1a]/70 max-w-[480px]">Be first to access real-time carbon tracking, verified offsets, and expert-led climate education.</p>
+
+                        <div class="flex flex-wrap gap-2.5 mt-8">
+                            <div class="inline-flex items-center gap-2 bg-[#b8e85f] px-4 py-2 rounded-full">
+                                <div class="w-4 h-4 rounded-full bg-[#0c2f1a]/15 flex items-center justify-center">
+                                    <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M3 6l2 2 4-4" stroke="#0c2f1a" stroke-width="1.6" stroke-linecap="round"/></svg>
+                                </div>
+                                <span class="text-[13px] font-medium text-[#0c2f1a]">Early Access</span>
+                            </div>
+                            <div class="inline-flex items-center gap-2 bg-[#b8e85f] px-4 py-2 rounded-full">
+                                <div class="w-4 h-4 rounded-full bg-[#0c2f1a]/15 flex items-center justify-center">
+                                    <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M3 6l2 2 4-4" stroke="#0c2f1a" stroke-width="1.6" stroke-linecap="round"/></svg>
+                                </div>
+                                <span class="text-[13px] font-medium text-[#0c2f1a]">Exclusive Content</span>
+                            </div>
+                            <div class="inline-flex items-center gap-2 bg-[#b8e85f] px-4 py-2 rounded-full">
+                                <div class="w-4 h-4 rounded-full bg-[#0c2f1a]/15 flex items-center justify-center">
+                                    <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M3 6l2 2 4-4" stroke="#0c2f1a" stroke-width="1.6" stroke-linecap="round"/></svg>
+                                </div>
+                                <span class="text-[13px] font-medium text-[#0c2f1a]">Priority Support</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:pl-4">
+                        <form onsubmit="event.preventDefault()">
+                            <div class="flex items-center bg-white/70 backdrop-blur-2xl rounded-full p-1.5 pl-6 border border-black/5 shadow-[0_12px_40px_rgba(12,47,26,0.12)]">
+                                <input type="email" required placeholder="Enter your email" class="flex-1 bg-transparent outline-none text-[15px] placeholder:text-[#0c2f1a]/40 text-[#0c2f1a] py-3.5 pr-3 font-[450]">
+                                <button type="submit" class="bg-[#0c2f1a] hover:bg-black text-white px-7 py-3.5 rounded-full text-[14px] font-[550] transition whitespace-nowrap shadow-[0_4px_16px_rgba(0,0,0,0.2)]">Join Waitlist</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#062b11] border-t border-white/[0.08]">
+        <div class="max-w-[1250px] mx-auto px-6 lg:px-8 py-10">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-7 h-7 rounded-full bg-gradient-to-b from-[#d1ff73] to-[#c8f066] flex items-center justify-center text-[#062b11] font-semibold text-[13px]">T</div>
+                    <span class="text-white text-[15px] font-medium tracking-tight">TerraCentral</span>
+                </div>
+                <p class="text-[13px] text-white/50">&copy; 2025 TerraCentral. Building a regenerative future.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
